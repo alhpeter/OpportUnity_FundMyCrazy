@@ -12,6 +12,11 @@ Unlike traditional investment models, **OpportUnity is designed around support w
 
 ---
 
+# Notion
+https://season-shrimp-22c.notion.site/OpportUnity-Implementation-Roadmap-e98c4098a6634bf19e7c7a884af06ddc
+
+---
+
 ## 🚨 The Problem
 
 Every year, students build innovative:
